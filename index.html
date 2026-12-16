@@ -21,6 +21,10 @@
   .card { background: var(--card); border-radius: 14px; padding: 14px 16px; margin: 10px 0; }
   .card b { display: block; margin-bottom: 4px; }
   section[lang="en"] { direction: ltr; text-align: left; border-top: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); margin-top: 40px; padding-top: 24px; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 12px 0; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 18px; display: block; }
+  .shots figcaption { text-align: center; font-size: 14px; color: var(--muted); margin-top: 6px; }
   footer { margin-top: 40px; font-size: 14px; }
 </style>
 </head>
@@ -34,6 +38,14 @@
       <div class="muted">האם יירד עליי גשם בשעה הקרובה?</div>
     </div>
   </header>
+
+  <h2>איך זה נראה</h2>
+  <div class="shots">
+    <figure><img src="shots/1-now.jpg" alt="מסך עכשיו: האם יירד גשם בשעה הקרובה" loading="lazy" width="600" height="1303"><figcaption>עכשיו</figcaption></figure>
+    <figure><img src="shots/2-radar.jpg" alt="מסך המכ״ם של השירות המטאורולוגי" loading="lazy" width="600" height="1303"><figcaption>מכ״ם</figcaption></figure>
+    <figure><img src="shots/3-rain.jpg" alt="מסך הגשם: כמויות מהתחנה הקרובה" loading="lazy" width="600" height="1303"><figcaption>גשם</figcaption></figure>
+    <figure><img src="shots/4-forecast.jpg" alt="מסך התחזית: תחזית ארצית, שעתית ויומית" loading="lazy" width="600" height="1303"><figcaption>תחזית</figcaption></figure>
+  </div>
 
   <h2>יצירת קשר</h2>
   <p>שאלות, תקלות או רעיונות: <a href="mailto:droreli@gmail.com?subject=%D7%92%D7%A9%D7%9D%20%D7%92%D7%A9%D7%9D">droreli@gmail.com</a></p>
