@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>גשם גשם: תמיכה</title>
+<meta name="description" content="גשם גשם: מכ״ם, מדי גשם ותחזית לשעה הקרובה בישראל. תמיכה ויצירת קשר.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1c1c1e; --muted: #5f6368; --accent: #0a6fd6; --card: #f2f5f9; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0a0e1a; --fg: #f2f2f7; --muted: #a1a1aa; --accent: #4fb3ff; --card: #151b2e; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { display: flex; gap: 16px; align-items: center; }
+  header img { width: 72px; height: 72px; border-radius: 16px; }
+  h1 { font-size: 30px; margin: 0; }
+  h2 { font-size: 19px; margin: 32px 0 8px; color: var(--accent); }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  .card { background: var(--card); border-radius: 14px; padding: 14px 16px; margin: 10px 0; }
+  .card b { display: block; margin-bottom: 4px; }
+  section[lang="en"] { direction: ltr; text-align: left; border-top: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); margin-top: 40px; padding-top: 24px; }
+  footer { margin-top: 40px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<section lang="he">
+  <header>
+    <img src="icon.png" alt="הסמל של גשם גשם">
+    <div>
+      <h1>גשם גשם</h1>
+      <div class="muted">האם יירד עליי גשם בשעה הקרובה?</div>
+    </div>
+  </header>
+
+  <h2>יצירת קשר</h2>
+  <p>שאלות, תקלות או רעיונות: <a href="mailto:droreli@gmail.com?subject=%D7%92%D7%A9%D7%9D%20%D7%92%D7%A9%D7%9D">droreli@gmail.com</a></p>
+
+  <h2>שאלות נפוצות</h2>
+  <div class="card"><b>מאיפה הנתונים?</b>המכ״ם, מדי הגשם, התחזיות והאזהרות הם של השירות המטאורולוגי. מפות המודלים מגיעות מ-Open-Meteo, מפלס הכנרת מ-data.gov.il, ומצב השלג מאתר החרמון.</div>
+  <div class="card"><b>כמה זה מדויק?</b>הגשם בשעה הקרובה הוא הערכה לפי תנועת העננים במכ״ם, לא הבטחה. ככל שמסתכלים רחוק יותר, הדיוק יורד.</div>
+  <div class="card"><b>למה המכ״ם לא מתעדכן כל דקה?</b>השירות המטאורולוגי מוסיף תמונה כל 5 דקות, והיא מגיעה באיחור של כמה דקות. האפליקציה בודקת כל דקה, ומראה תמונה חדשה ברגע שהיא מתפרסמת.</div>
+  <div class="card"><b>איך מחליפים מקום?</b>לוחצים על סמל המיקום למעלה. אפשר לבחור "המיקום שלי" או כל אחד מ-175 היישובים.</div>
+  <div class="card"><b>מה זה סיכום ה-AI?</b>תוספת רשות. היא עובדת רק עם מפתח OpenAI משלך, ורק אחרי שתאשר בהגדרות לשלוח את הנתונים. בלי זה, כל שאר האפליקציה עובדת כרגיל.</div>
+  <div class="card"><b>האם זו אפליקציה רשמית?</b>לא. גשם גשם היא אפליקציה עצמאית. היא לא קשורה לשירות המטאורולוגי ולא מחליפה את התחזיות והאזהרות הרשמיות שלו.</div>
+
+  <p><a href="privacy.html">מדיניות פרטיות</a></p>
+</section>
+
+<section lang="en">
+  <h2>RainRain (גשם גשם): support</h2>
+  <p>RainRain is a free Hebrew app that shows the rain radar, the nearest rain gauge and the rain forecast for the next hour in Israel.</p>
+  <p>Contact: <a href="mailto:droreli@gmail.com?subject=RainRain">droreli@gmail.com</a></p>
+  <p>Data: Israel Meteorological Service, Open-Meteo (CC BY 4.0), data.gov.il and skihermon.co.il. RainRain is independent and not affiliated with the Israel Meteorological Service.</p>
+  <p><a href="privacy.html">Privacy policy</a></p>
+</section>
+
+<footer class="muted">© 2026 Dror Ben Eliyahu</footer>
+</main>
+</body>
+</html>
